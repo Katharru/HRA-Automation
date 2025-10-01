@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="none" name="Failed suite [Suite]">
+  <test parallel="none" name="Test(failed)" preserve-order="true">
+    <classes>
+      <class name="Script.LoginTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.LoginTest -->
+      <class name="Script.PurchesOrderListTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.PurchesOrderListTest -->
+      <class name="Script.PaymentTest">
+        <methods>
+          <include name="MethodSetup"/>
+          <include name="Invoice"/>
+        </methods>
+      </class> <!-- Script.PaymentTest -->
+      <class name="Script.TestSupplier">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.TestSupplier -->
+      <class name="Script.GRNTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.GRNTest -->
+      <class name="Script.NewPOTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.NewPOTest -->
+      <class name="Script.InvoiceTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.InvoiceTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
